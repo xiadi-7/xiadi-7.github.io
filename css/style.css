@@ -903,3 +903,139 @@ button,
     transform:scale(1.08);
 }
 
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px){
+
+    /* NAV */
+
+    .nav{
+        padding:20px;
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .nav-logo{
+        position:static;
+        transform:none;
+        width:60px;
+    }
+
+    .nav-links{
+        gap:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .nav-links a{
+        font-size:12px;
+    }
+
+    /* TITLES */
+
+    .intro h1,
+    .banner h1,
+    .kahoot-hero h1,
+    .trivia-hero h1,
+    .interview-hero h1{
+        font-size:55px;
+        line-height:1.1;
+    }
+
+    .country-info h2,
+    .activity-info h2,
+    .blog-card h3{
+        font-size:40px;
+        line-height:1.2;
+    }
+
+    /* BLOG */
+
+    .blog-card{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+
+    .blog-card:nth-child(even){
+        direction:ltr;
+    }
+
+    .blog-card img{
+        height:250px;
+    }
+
+    /* RECIPE */
+
+    .recipe-page{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+
+    .recipe-image{
+        height:400px;
+    }
+
+    .recipe-content h1{
+        font-size:50px;
+        padding-left:20px;
+    }
+
+    /* KAHOOT */
+
+    .learned-grid{
+        grid-template-columns:1fr;
+        gap:60px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .editorial-layout{
+        grid-template-columns:1fr;
+    }
+
+    .editorial-bottom{
+        grid-template-columns:1fr;
+    }
+
+    /* INTERVIEWS */
+
+    .interviews-grid{
+        grid-template-columns:1fr;
+    }
+
+    /* TRIVIA */
+
+    .country-showcase{
+        padding:0 20px;
+    }
+
+    .cards-slider{
+        gap:10px;
+    }
+
+    .card-item{
+        flex:0 0 180px;
+    }
+
+    .arrow{
+        width:45px;
+        height:45px;
+        font-size:20px;
+    }
+
+    /* GENERAL */
+
+    .about,
+    .team,
+    .recipes-section,
+    .blog-section,
+    .contribute-section{
+        padding:60px 20px;
+    }
+
+}
+
